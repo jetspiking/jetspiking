@@ -10,6 +10,7 @@ For a comprehensive view of my work and projects, please visit Jetspiking's Libr
 -->
 
 Owner of Open System Query
+
 Software architect and technical writer
 
 ---
